@@ -10,7 +10,7 @@ import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
-@WebServlet("/InsertServlet")
+@WebSevlet("/InsertServlet")
 public class InsertServlet extends HttpServlet {
     private static final long serialVersionUID = 1L;
 
@@ -28,7 +28,7 @@ public class InsertServlet extends HttpServlet {
         try {
             // JDBC connection code
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/travelagency", "root", "sunny");
+            Connection con = DriveManager.getConnection("jdbc:mysql://localhost:3306/travelagency", "root", "sunny");
 
             // SQL query to insert data
             String query = "INSERT INTO cardetails (CAR_NAME, PRICE_HOUR, TYPE, NO_OF_CARS) VALUES (?, ?, ?, ?)";

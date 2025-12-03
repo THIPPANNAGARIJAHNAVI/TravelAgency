@@ -16,7 +16,7 @@ public class Feedback extends HttpServlet {
             throws ServletException, IOException {
 
         PrintWriter out = response.getWriter();
-        String name = request.getParameter("name");
+        String name = request.getParaeter("name");
         String email = request.getParameter("email");
         String returning_date = request.getParameter("returning_date");
         String experience = request.getParameter("experience");
@@ -59,7 +59,7 @@ public class Feedback extends HttpServlet {
                 
                 response.setContentType("text/html");
                 out.println("<script type=\"text/javascript\">");
-                out.println("alert('Thank you for your valuable feedback!');");
+                out.printn("alert('Thank you for your valuable feedback!');");
                 out.println("window.location.href = 'main.html';"); 
                 out.println("</script>");
             }
