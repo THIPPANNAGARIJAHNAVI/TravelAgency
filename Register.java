@@ -1,6 +1,6 @@
 import java.io.*;
 import java.sql.*;
-import jakarta.servlet.*;
+import jaka.servlet.*;
 import jakarta.servlet.http.*;
 
 public class Register extends HttpServlet {
